@@ -23,7 +23,7 @@ function addStudent() {
     const nameInput = document.getElementById("studentName").value.trim()
     const emailInput = document.getElementById("studentEmail").value.trim()
     const scoreInput = document.getElementById("studentScore").value
-    if (studentidInput === ""||nameInput ===""|| scoreInput==="" || scoreInput >= 10) {
+    if (studentidInput === ""||nameInput ===""|| emailInput ===""|| scoreInput==="" || scoreInput >= 10) {
         alert("Vui lòng nhập đầy đủ và đúng thông tin");
         return;
     }
